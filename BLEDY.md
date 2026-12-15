@@ -12,6 +12,14 @@ Poprawka: fix(przyklad): include the last item
 
 ## Znalezione błędy
 
-issue (blocking): `src/app/kolekcja/RarityFilter.tsx:11,` After clicking one of the filters button on a "Kolekcja" page results are not refreshed
+```
+issue (blocking): `src/app/kolekcja/RarityFilter.tsx:11` After clicking one of the filters button on a "Kolekcja" page results are not refreshed
 
 Poprawka: fix(nuqs): re-render server components on URL updates
+```
+
+```
+issue (blocking): `src/lib/api.ts:22-24` Filters on a 'Dziennik' page can't be multi-selected due to array query params being sent as one comma-joined value (`String(['sunny', 'rainy'])` → `weather=sunny,rainy`) and not as repeated keys/values. Another issue is empty array [] which could be sent as key/no-value: `weather=`.
+
+Poprawka: fix(api): send array query params as repeated keys
+```
