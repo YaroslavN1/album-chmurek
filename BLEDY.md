@@ -11,3 +11,7 @@ Poprawka: fix(przyklad): include the last item
 ```
 
 ## Znalezione błędy
+
+issue (blocking): `src/app/kolekcja/RarityFilter.tsx:11,` After clicking one of the filters button on a "Kolekcja" page results are not refreshed
+
+Poprawka: fix(nuqs): re-render server components on URL updates
