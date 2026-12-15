@@ -18,7 +18,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
     return (
         <html lang="pl" className={nunito.variable}>
             <body>
-                <NuqsAdapter>
+                <NuqsAdapter defaultOptions={{ shallow: false }}>
                     <Header />
                     <main className="mx-auto w-full max-w-6xl px-4 py-6 md:px-8 md:py-10">
                         {children}
