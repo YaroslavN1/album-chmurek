@@ -41,3 +41,9 @@ issue (non-blocking): `src/components/ui/dialog.tsx:28` Dialog's close button is
 
 Poprawka: fix(ui): add accessible name to dialog close button
 ```
+
+```
+issue (non-blocking): `src/components/Header.tsx:12` On screens narrower than about 490 px the header doesn't fit and the whole page scrolls to the left. The app should work from 360 px.
+
+Poprawka: fix(header): prevent overflow on narrow header
+```

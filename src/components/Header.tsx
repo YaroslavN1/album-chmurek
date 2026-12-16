@@ -9,7 +9,7 @@ export async function Header() {
 
     return (
         <header className="border-b-2 border-outline-variant bg-surface-container">
-            <div className="mx-auto flex w-full max-w-6xl items-center gap-6 px-4 py-3 md:px-8">
+            <div className="mx-auto flex flex-wrap w-full max-w-6xl items-center gap-6 px-4 py-3 md:px-8">
                 <Link
                     href="/kolekcja"
                     className="flex items-center gap-2 rounded-full text-lg font-bold"
@@ -20,7 +20,9 @@ export async function Header() {
                         width={44}
                         height={47}
                     />
-                    Album chmurek
+                    <span className="sr-only sm:not-sr-only">
+                        Album chmurek
+                    </span>
                 </Link>
 
                 <nav aria-label="Główna" className="flex gap-1">
