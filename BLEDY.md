@@ -47,3 +47,9 @@ issue (non-blocking): `src/components/Header.tsx:12` On screens narrower than ab
 
 Poprawka: fix(header): prevent overflow on narrow header
 ```
+
+```
+issue (non-blocking): `src/app/kolekcja/search-params.ts:4` Rarity value from the URL is passed to the API without checking. An unknown value like `?rzadkosc=abc` shows the error page instead of the collection.
+
+Poprawka: fix(kolekcja): ignore unknown rarity in URL
+```
