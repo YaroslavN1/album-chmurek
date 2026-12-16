@@ -1,6 +1,6 @@
 export function SightingsListSkeleton() {
     return (
-        <div className="flex flex-col gap-4">
+        <div className="flex flex-col gap-4" aria-busy>
             <span className="sr-only">Ładowanie obserwacji</span>
             {Array.from({ length: 8 }, (_, index) => (
                 <div
