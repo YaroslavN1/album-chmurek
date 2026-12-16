@@ -53,3 +53,9 @@ issue (non-blocking): `src/app/kolekcja/search-params.ts:4` Rarity value from th
 
 Poprawka: fix(kolekcja): ignore unknown rarity in URL
 ```
+
+```
+issue (non-blocking): `src/components/CloudCard.tsx:18` The image's alt repeats the cloud's name, which is already in the heading. Screen readers read each card as "Chmurbert Chmurbert Legendarna".
+
+Poprawka: fix(ui): avoid repeating cloud name on collection cards
+```
