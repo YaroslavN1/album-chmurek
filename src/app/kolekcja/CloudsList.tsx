@@ -1,8 +1,9 @@
 import { CloudCard } from '@/components/CloudCard';
 import { EmptyState } from '@/components/EmptyState';
 import { getClouds } from '@/lib/clouds/queries';
+import type { Rarity } from '@/lib/clouds/schemas';
 
-export async function CloudsList({ rarity }: { rarity: string | null }) {
+export async function CloudsList({ rarity }: { rarity: Rarity | null }) {
     const clouds = await getClouds({ rarity });
 
     if (clouds.length === 0) {
