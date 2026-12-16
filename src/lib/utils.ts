@@ -13,3 +13,8 @@ const dateFormat = new Intl.DateTimeFormat('pl-PL', {
 export function formatDate(isoDate: string) {
     return dateFormat.format(new Date(isoDate));
 }
+
+export function todayIso() {
+    // The sv-SE locale formats dates as YYYY-MM-DD, in local time
+    return new Date().toLocaleDateString('sv-SE');
+}

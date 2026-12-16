@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { raritySchema, weatherSchema } from '@/lib/clouds/schemas';
+import { todayIso } from '@/lib/utils';
 
 const sightingCloudSchema = z
     .object({
@@ -27,3 +28,21 @@ export const sightingSchema = z
     }));
 
 export type Sighting = z.infer<typeof sightingSchema>;
+
+export const sightingFormSchema = z.object({
+    cloudId: z.string().min(1, 'Wybierz chmurkę'),
+    spottedOn: z.iso
+        .date('Podaj datę')
+        .refine(
+            (date) => date <= todayIso(),
+            'Data nie może być w przyszłości',
+        ),
+    place: z
+        .string()
+        .trim()
+        .min(1, 'Podaj miejsce')
+        .max(80, 'Nazwa miejsca może mieć najwyżej 80 znaków'),
+    note: z.string().trim().max(500, 'Notatka może mieć najwyżej 500 znaków'),
+});
+
+export type SightingFormValues = z.infer<typeof sightingFormSchema>;

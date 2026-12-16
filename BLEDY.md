@@ -35,3 +35,9 @@ issue (blocking): `src/lib/session/role.ts:18` when role isn't chosen currently 
 
 Poprawka: fix(session): set default role to 'guest'
 ```
+
+```
+issue (non-blocking): `src/components/ui/dialog.tsx:28` Dialog's close button is just an icon and doesn't have a name. It needs separate name for screen readers.
+
+Poprawka: fix(ui): add accessible name to dialog close button
+```
