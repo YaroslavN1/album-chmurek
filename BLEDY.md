@@ -23,3 +23,9 @@ issue (blocking): `src/lib/api.ts:22-24` Filters on a 'Dziennik' page can't be m
 
 Poprawka: fix(api): send array query params as repeated keys
 ```
+
+```
+issue (non-blocking): `src/app/kolekcja/loading.tsx` The collection skeleton also applies to the nested `[id]` route, so opening a cloud's details shows a grid skeleton that doesn't match the page, and screen readers announce "Ładowanie kolekcji" instead of a message about the details.
+
+Poprawka: fix(kolekcja): add matching skeleton for cloud details
+```
