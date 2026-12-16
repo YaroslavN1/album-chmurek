@@ -29,3 +29,9 @@ issue (non-blocking): `src/app/kolekcja/loading.tsx` The collection skeleton als
 
 Poprawka: fix(kolekcja): add matching skeleton for cloud details
 ```
+
+```
+issue (blocking): `src/lib/session/role.ts:18` when role isn't chosen currently it defaults to 'observer', but should be 'guest' "README.md:30"
+
+Poprawka: fix(session): set default role to 'guest'
+```
